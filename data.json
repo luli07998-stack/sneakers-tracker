@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-25",
  "source": "POIZON KR 신상품순 · atmos 도쿄 한정/신착",
  "fx": {
   "jpy_krw": 8.209,
@@ -567,6 +567,24 @@
    "deals": "",
    "img": "imgs/stansmith80s-black.jpg",
    "url": "https://www.atmos-tokyo.com/item/adidas/lb8138"
+  },
+  {
+   "id": "vomero-premium-blue-eclipse",
+   "brand": "nike",
+   "brandName": "나이키",
+   "name": "보메로 프리미엄 '블루 이클립스'",
+   "sub": "Vomero Premium · 줌X·더블 에어 줌 55mm",
+   "article": "HQ2050-400",
+   "price": 31900,
+   "currency": "JPY",
+   "source": "atmos",
+   "sourceName": "atmos 도쿄",
+   "status": "선발매",
+   "note": "일본 12/18 발매 31,900엔(atmos·A+S). 국내 정식 발매 미확인",
+   "release": "2026-12-18",
+   "deals": "",
+   "img": "imgs/vomero-premium-blue-eclipse.jpg",
+   "url": "https://www.atmos-tokyo.com/item/nike/hq2050-400"
   },
   {
    "id": "campus00s-cny2027",
