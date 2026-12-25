@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "source": "POIZON KR 신상품순 · atmos 도쿄 한정/신착",
  "fx": {
   "jpy_krw": 8.209,
@@ -531,6 +531,24 @@
    "deals": "",
    "img": "imgs/catch-sand.jpg",
    "url": "https://kr.poizon.com/product/puma-catch-casual-shoes-beige-flat-lace-up-low-top-round-tip-402681-27-8300238603482433"
+  },
+  {
+   "id": "goadome-cosmic-bonsai",
+   "brand": "nike",
+   "brandName": "나이키",
+   "name": "에어맥스 고어돔 로우 '코스믹 분재'",
+   "sub": "Air Max Goadome Low · 그린 크록 엠보싱",
+   "article": "IV4517-300",
+   "price": 26400,
+   "currency": "JPY",
+   "source": "atmos",
+   "sourceName": "atmos 도쿄",
+   "status": "선발매",
+   "note": "일본 atmos 12/26 신착 26,400엔(해외 2027 봄 예정). 국내 정식 발매 미확인",
+   "release": "2026-12-26",
+   "deals": "",
+   "img": "imgs/goadome-cosmic-bonsai.jpg",
+   "url": "https://www.atmos-tokyo.com/item/nike/iv4517-300"
   },
   {
    "id": "moon-shoe-palomino",
