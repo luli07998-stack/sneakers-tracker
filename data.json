@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "source": "POIZON KR 신상품순 · atmos 도쿄 한정/신착",
  "fx": {
   "jpy_krw": 8.209,
@@ -531,6 +531,24 @@
    "deals": "",
    "img": "imgs/catch-sand.jpg",
    "url": "https://kr.poizon.com/product/puma-catch-casual-shoes-beige-flat-lace-up-low-top-round-tip-402681-27-8300238603482433"
+  },
+  {
+   "id": "shox-monsterfly-black",
+   "brand": "nike",
+   "brandName": "나이키",
+   "name": "W 샥스 몬스터플라이 '블랙 실버'",
+   "sub": "W Shox Monsterfly · 실버 힐 컬럼 (IQ7384-002 동시 발매)",
+   "article": "IQ7384-001",
+   "price": 22000,
+   "currency": "JPY",
+   "source": "atmos",
+   "sourceName": "atmos 도쿄",
+   "status": "선발매",
+   "note": "일본 atmos 12/27 09시 발매 22,000엔(그레이 IQ7384-002 포함). 국내 정식 발매 미확인",
+   "release": "2026-12-27",
+   "deals": "",
+   "img": "imgs/shox-monsterfly-black.jpg",
+   "url": "https://www.atmos-tokyo.com/item/nike/iq7384-001"
   },
   {
    "id": "goadome-cosmic-bonsai",
