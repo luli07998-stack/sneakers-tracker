@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "source": "POIZON KR 신상품순 · atmos 도쿄 한정/신착",
  "fx": {
   "jpy_krw": 8.209,
@@ -549,6 +549,24 @@
    "deals": "",
    "img": "imgs/shox-monsterfly-black.jpg",
    "url": "https://www.atmos-tokyo.com/item/nike/iq7384-001"
+  },
+  {
+   "id": "air-liquid-max-white-chrome",
+   "brand": "nike",
+   "brandName": "나이키",
+   "name": "에어 리퀴드 맥스 '화이트 크롬'",
+   "sub": "Air Liquid Max · 화이트/크롬/블랙 (글로벌 12/27 발매)",
+   "article": "IQ7634-100",
+   "price": 30800,
+   "currency": "JPY",
+   "source": "atmos",
+   "sourceName": "atmos 도쿄",
+   "status": "선발매",
+   "note": "일본 12/12·글로벌 12/27 발매 30,800엔($220). 국내는 블랙 컬러(IQ7634-007 등)만 확인",
+   "release": "2026-12-27",
+   "deals": "",
+   "img": "imgs/air-liquid-max-white-chrome.jpg",
+   "url": "https://www.atmos-tokyo.com/item/nike/iq7634-100"
   },
   {
    "id": "goadome-cosmic-bonsai",
