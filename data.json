@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "source": "POIZON KR 신상품순 · atmos 도쿄 한정/신착",
  "fx": {
   "jpy_krw": 8.209,
@@ -531,6 +531,24 @@
    "deals": "",
    "img": "imgs/catch-sand.jpg",
    "url": "https://kr.poizon.com/product/puma-catch-casual-shoes-beige-flat-lace-up-low-top-round-tip-402681-27-8300238603482433"
+  },
+  {
+   "id": "ugg-tazzlyn-ankle-warmer-blk",
+   "brand": "ugg",
+   "brandName": "어그",
+   "name": "W 타즐린 앵클 워머 '블랙'",
+   "sub": "W Tazzlyn Ankle Warmer · 탈부착 니트 워머 (1189590-cbblg 동시 발매)",
+   "article": "1189590-blk",
+   "price": 31900,
+   "currency": "JPY",
+   "source": "atmos",
+   "sourceName": "atmos 도쿄",
+   "status": "선발매",
+   "note": "해외 12/4 발매(€170)·일본 atmos 31,900엔. 국내는 병행/직구만 보이고 공식 발매 미확인",
+   "release": "2026-12-29",
+   "deals": "",
+   "img": "imgs/ugg-tazzlyn-ankle-warmer-blk.jpg",
+   "url": "https://www.atmos-tokyo.com/item/ugg/1189590-blk"
   },
   {
    "id": "shox-monsterfly-black",
