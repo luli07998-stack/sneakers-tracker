@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "source": "POIZON KR 신상품순 · atmos 도쿄 한정/신착",
  "fx": {
   "jpy_krw": 8.209,
@@ -549,6 +549,24 @@
    "deals": "",
    "img": "imgs/ugg-tazzlyn-ankle-warmer-blk.jpg",
    "url": "https://www.atmos-tokyo.com/item/ugg/1189590-blk"
+  },
+  {
+   "id": "vomero-premium-pink-spell",
+   "brand": "nike",
+   "brandName": "나이키",
+   "name": "W 보메로 프리미엄 '핑크 스펠'",
+   "sub": "W Vomero Premium · 오프화이트/블랙/핑크 스펠",
+   "article": "HM5973-106",
+   "price": 31900,
+   "currency": "JPY",
+   "source": "atmos",
+   "sourceName": "atmos 도쿄",
+   "status": "선발매",
+   "note": "일본 12/28 발매 31,900엔. 국내는 펄 핑크(HM5973-606)·라일락(HM5973-103)만 확인",
+   "release": "2026-12-28",
+   "deals": "",
+   "img": "imgs/vomero-premium-pink-spell.jpg",
+   "url": "https://www.atmos-tokyo.com/item/nike/hm5973-106"
   },
   {
    "id": "shox-monsterfly-black",
