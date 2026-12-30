@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "source": "POIZON KR 신상품순 · atmos 도쿄 한정/신착",
  "fx": {
   "jpy_krw": 8.209,
@@ -657,6 +657,24 @@
    "deals": "",
    "img": "imgs/stansmith80s-black.jpg",
    "url": "https://www.atmos-tokyo.com/item/adidas/lb8138"
+  },
+  {
+   "id": "af1-sage-hi-suede-brown",
+   "brand": "nike",
+   "brandName": "나이키",
+   "name": "W AF1 세이지 하이 스웨이드 '바로크 브라운'",
+   "sub": "W AF1 Sage Hi Suede · 바로크 브라운 스웨이드 하이탑",
+   "article": "JA9104-237",
+   "price": 21230,
+   "currency": "JPY",
+   "source": "atmos",
+   "sourceName": "atmos 도쿄",
+   "status": "선발매",
+   "note": "해외 12/18 발매($130)·일본 atmos 21,230엔. 국내 정식 발매 미확인",
+   "release": "2026-12-18",
+   "deals": "",
+   "img": "imgs/af1-sage-hi-suede-brown.jpg",
+   "url": "https://www.atmos-tokyo.com/item/nike/ja9104-237"
   },
   {
    "id": "vomero-premium-blue-eclipse",
