@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "source": "POIZON KR 신상품순 · atmos 도쿄 한정/신착",
  "fx": {
   "jpy_krw": 8.209,
@@ -81,6 +81,24 @@
    "deals": "",
    "img": "imgs/atmos-ugg-ultra-plains.jpg",
    "url": "https://www.atmos-tokyo.com/item/ugg-footwear/1178110-fdj"
+  },
+  {
+   "id": "u18901xh-black",
+   "brand": "nb",
+   "brandName": "뉴발란스",
+   "name": "1890A 덱 슈즈 '블랙' (atmos Exclusive)",
+   "sub": "U18901XH · 올레더 모크/로퍼형 ABZORB 1890A",
+   "article": "U18901XH",
+   "price": 29920,
+   "currency": "JPY",
+   "source": "atmos",
+   "sourceName": "atmos 도쿄",
+   "status": "미발매",
+   "note": "일본 atmos 단독 한정(¥29,920). 국내 정식 발매 미확인",
+   "release": "2027-01-01",
+   "deals": "",
+   "img": "imgs/u18901xh-black.jpg",
+   "url": "https://www.atmos-tokyo.com/item/newbalance/u18901xh"
   },
   {
    "id": "stansmith80s-madeinla",
