@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "source": "POIZON KR 신상품순 · atmos 도쿄 한정/신착",
  "fx": {
   "jpy_krw": 8.209,
@@ -81,6 +81,24 @@
    "deals": "",
    "img": "imgs/atmos-ugg-ultra-plains.jpg",
    "url": "https://www.atmos-tokyo.com/item/ugg-footwear/1178110-fdj"
+  },
+  {
+   "id": "umt103fz-white",
+   "brand": "nb",
+   "brandName": "뉴발란스",
+   "name": "MT10 '루나 뉴 이어 화이트' (atmos Exclusive)",
+   "sub": "UMT103FZ · 비브람 솔 미니머스 트레일 (UMT1089R 동시 발매)",
+   "article": "UMT103FZ",
+   "price": 19800,
+   "currency": "JPY",
+   "source": "atmos",
+   "sourceName": "atmos 도쿄",
+   "status": "미발매",
+   "note": "일본 atmos·NB 직영 단독 한정(¥19,800, 1/1 발매). 국내 정식 발매 미확인",
+   "release": "2027-01-01",
+   "deals": "",
+   "img": "imgs/umt103fz-white.jpg",
+   "url": "https://www.atmos-tokyo.com/item/newbalance/umt103fz"
   },
   {
    "id": "u18901xh-black",
